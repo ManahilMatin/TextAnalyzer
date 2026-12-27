@@ -65,7 +65,6 @@ def check_analyzer_invariants(analyzer):
         raise AssertionError(
             "Sentiment pipeline must be callable."
         )
-
     return True
 
 

@@ -98,9 +98,9 @@ def test_sentiment_output_structure(analyzer):
         "This is an excellent and wonderful experience."
     )
     assert isinstance(result, dict)
-    assert "Sentiment" in result
-    assert "Confidence" in result
-    assert result["Sentiment"] == "POSITIVE"
+    assert "sentiment" in result
+    assert "confidence" in result
+    assert result["sentiment"] == "POSITIVE"
 
 
 #Test 19. Check sentiment confidence range
@@ -114,7 +114,7 @@ def test_sentiment_confidence_range(analyzer):
     result = analyzer.analyze_sentiment(
         "This was a terrible experience."
     )
-    assert 0 <= result["Confidence"] <= 1
+    assert 0 <= result["confidence"] <= 1
 
 
 #Test 20. Check summary output

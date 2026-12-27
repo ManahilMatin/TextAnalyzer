@@ -22,8 +22,8 @@ def test_sentiment_integration():
         mock_loader.assert_called_once()
 
         #Check sentiment result
-        assert result["Sentiment"] == "POSITIVE"
-        assert result["Confidence"] == 0.97
+        assert result["sentiment"] == "POSITIVE"
+        assert result["confidence"] == 0.97
 
 
 # TEST 2: Summarization integration
@@ -137,8 +137,8 @@ def test_complete_text_analysis():
         summary = analyzer.summarize_text(text)
 
         # Verify both techniques produced outputs
-        assert sentiment["Sentiment"] == "POSITIVE"
-        assert sentiment["Confidence"] == 0.95
+        assert sentiment["sentiment"] == "POSITIVE"
+        assert sentiment["confidence"] == 0.95
 
         assert isinstance(summary, str)
         assert len(summary) > 0

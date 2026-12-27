@@ -9,23 +9,23 @@ def analyze_text(text):
     sentiment_output = ""
     summary_output = ""
 
-    # Sentiment analysis
     try:
         result = analyzer.analyze_sentiment(text)
 
         sentiment_output = (
-            f"{result['sentiment']}\n"
+            f"Sentiment: {result['sentiment']}\n"
             f"Confidence: {result['confidence'] * 100:.2f}%"
         )
 
     except Exception as error:
+        print("SENTIMENT ERROR:", repr(error))
         sentiment_output = f"Sentiment Error: {error}"
 
-    # Text summarization
     try:
         summary_output = analyzer.summarize_text(text)
 
     except Exception as error:
+        print("SUMMARY ERROR:", repr(error))
         summary_output = f"Summary Error: {error}"
 
     return sentiment_output, summary_output

@@ -1,7 +1,25 @@
+# Python cache
 __pycache__/
 *.py[cod]
 .pytest_cache/
-.venv/
+
+# Virtual environments
 venv/
-text_analyzer.log
+.venv/
+env/
+.cache
+
+# Model cache
+.cache/
+huggingface/
+
+# IDE files
+.vscode/
+.idea/
+
+# Environment variables
 .env
+
+# OS files
+.DS_Store
+Thumbs.db

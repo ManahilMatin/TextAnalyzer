@@ -1,4 +1,5 @@
 gradio
-transformers>=4.57,<5
+transformers
 torch
-pytests
+pytest
+sentencepiece
